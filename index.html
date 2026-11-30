@@ -3,37 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hummly</title>
-<meta name="description" content="Hummly — a calm home-cleaning helper with Hummi the hummingbird.">
+<title>Hummly: Home Cleaning</title>
+<meta name="description" content="A gentle home-cleaning plan for busy homes and ADHD brains. A few small tasks a day, no streaks, no guilt — and a garden that blooms with every one you finish.">
+<meta name="apple-itunes-app" content="app-id=6839158556">
+<meta property="og:title" content="Hummly: Home Cleaning">
+<meta property="og:description" content="A few small tasks a day, picked for you. No streaks, no guilt.">
+<meta property="og:image" content="https://hummlyapp.com/img/en_1_today.jpg">
 <link rel="icon" href="hummi.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
 <style>
-  :root { --green: #2E9E6E; --text: #16302A; --muted: #4D6359; --bg: #F1F4EA; }
-  body {
-    margin: 0; min-height: 100vh; display: grid; place-items: center;
-    background: var(--bg); color: var(--text);
-    font: 17px/1.6 "Nunito Sans", system-ui, -apple-system, sans-serif;
-    text-align: center; padding: 16px; box-sizing: border-box;
+  :root {
+    --green: #2E9E6E; --text: #16302A; --muted: #4D6359;
+    --bg: #F1F4EA; --card: #FFFFFF; --line: #DCE4D6;
   }
-  img { width: 120px; height: 120px; }
-  h1 { font: 700 40px/1.1 "Bricolage Grotesque", system-ui, sans-serif; margin: 12px 0 8px; }
-  p { color: var(--muted); max-width: 420px; margin: 0 auto 24px; }
-  a { color: var(--green); font-weight: 700; }
-  nav a { margin: 0 10px; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 "Nunito Sans", system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 16px 32px; text-align: center; }
+  .hummi { width: 112px; height: 112px; }
+  h1 { font: 700 44px/1.1 "Bricolage Grotesque", system-ui, sans-serif; margin: 12px 0 12px; }
+  .lead { color: var(--muted); max-width: 520px; margin: 0 auto 28px; font-size: 19px; }
+  .badge { display: inline-block; }
+  .badge img { height: 54px; width: auto; display: block; }
+  .shots {
+    display: flex; gap: 20px; justify-content: center;
+    margin: 48px 0 40px; flex-wrap: wrap;
+  }
+  .shots img {
+    width: 220px; max-width: 70vw; height: auto; border-radius: 28px;
+    box-shadow: 0 10px 30px rgba(22, 48, 42, 0.12);
+  }
+  ul.points {
+    list-style: none; padding: 0; margin: 0 auto 40px; max-width: 560px;
+    text-align: left; display: grid; gap: 12px;
+  }
+  ul.points li {
+    background: var(--card); border-radius: 16px; padding: 14px 18px;
+  }
+  ul.points b { color: var(--text); }
+  footer { border-top: 1px solid var(--line); padding: 20px 16px 32px; text-align: center; }
+  footer a { color: var(--green); font-weight: 700; margin: 0 10px; }
+  @media (max-width: 520px) {
+    h1 { font-size: 36px; }
+    .shots img { width: 70vw; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <img src="hummi.svg" alt="Hummi the hummingbird">
+  <img class="hummi" src="hummi.svg" alt="Hummi the hummingbird">
   <h1>Hummly</h1>
-  <p>A calm home-cleaning helper. Small daily tasks, no guilt, and a garden that blooms with every one you finish.</p>
-  <nav>
-    <a href="support/">Help</a>
-    <a href="privacy/">Privacy Policy</a>
-    <a href="mailto:support@hummlyapp.com">Contact</a>
-  </nav>
+  <p class="lead">A gentle home-cleaning plan for busy homes and ADHD brains. A few small tasks a day, no streaks, no guilt — and a garden that blooms with every one you finish.</p>
+  <a class="badge" href="https://apps.apple.com/app/id6839158556">
+    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store">
+  </a>
+
+  <div class="shots">
+    <img src="img/en_1_today.jpg" alt="Today's short cleaning plan with Hummi">
+    <img src="img/en_2_together.jpg" alt="Clean together timer with Hummi">
+    <img src="img/en_3_garden.jpg" alt="A garden of flowers for finished tasks">
+  </div>
+
+  <ul class="points">
+    <li><b>About 15 minutes a day.</b> Hummly picks what your home needs today — do it, skip it, or move it to tomorrow.</li>
+    <li><b>Missed days never pile up.</b> Tomorrow's plan is never longer because of today.</li>
+    <li><b>Clean together.</b> Not sure where to start? Hummi flies alongside you for 5–30 minutes.</li>
+    <li><b>Private by design.</b> Your plan lives on your phone and works offline. No sign-up.</li>
+  </ul>
 </main>
+<footer>
+  <a href="support/">Help</a>
+  <a href="privacy/">Privacy Policy</a>
+  <a href="mailto:support@hummlyapp.com">Contact</a>
+</footer>
 </body>
 </html>
